@@ -22,6 +22,8 @@ sites:
         origins:
           - http://localhost:8000
           - http://127.0.0.1:8000
+          - http://localhost:8082
+          - http://127.0.0.1:8082
         environments:
           - local
         key_ref: env:DEV_BEACON_KEY

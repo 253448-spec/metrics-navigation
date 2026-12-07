@@ -25,8 +25,8 @@ class Settings(BaseSettings):
     admin_api_key: str = "dev-admin-key"
     ip_hash_salt: str = "dev-salt-change-me"
 
-    cors_origins: str = "http://localhost:8000"
-    cors_origin_regex: str = r"https://.*\.vercel\.app"
+    cors_origins: str = "http://localhost:8000,http://127.0.0.1:8082,http://127.0.0.1:8083"
+    cors_origin_regex: str = r"https://.*\.(vercel\.app|onrender\.com)"
 
     bootstrap_file: str = "config/bootstrap.yaml"
     bootstrap_on_start: bool = True
